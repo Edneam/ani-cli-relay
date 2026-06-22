@@ -88,7 +88,7 @@ module.exports = async (req, res) => {
     const base = HOSTS[prefix];
     if (!base) {
       res.statusCode = 404;
-      res.end("AniRelay: bad route. Use /a, /b, or /v?u=. See https://github.com/");
+      res.end("AniRelay: bad route. Use /a, /b, or /v?u=. See https://github.com/Edneam/ani-cli-relay");
       return;
     }
     let rest = url.slice(2);

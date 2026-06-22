@@ -24,7 +24,7 @@ mpv     ──────────────────── video, dire
 ## Install
 
 ```sh
-git clone https://github.com/<owner>/ani-cli-relay
+git clone https://github.com/Edneam/ani-cli-relay
 cd ani-cli-relay
 vercel login          # if you haven't already
 ./install.sh
