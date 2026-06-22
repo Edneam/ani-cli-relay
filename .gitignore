@@ -1,0 +1,6 @@
+node_modules/
+relay/.vercel/
+.vercel/
+*.bin
+*.log
+.DS_Store
