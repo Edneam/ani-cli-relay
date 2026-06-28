@@ -4,3 +4,4 @@ relay/.vercel/
 *.bin
 *.log
 .DS_Store
+/bin/
