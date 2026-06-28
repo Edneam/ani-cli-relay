@@ -17,11 +17,21 @@ mpv     ──────────────────── video, dire
 
 ## Prerequisites
 
+### Linux/macOS
 - `ani-cli`'s usual deps: **curl**, **mpv**, **fzf** (and `ffmpeg`/`yt-dlp` if you download).
 - A free **Vercel** account + the Vercel CLI (`npm i -g vercel`, then `vercel login`).
 - `~/.local/bin` on your `PATH` (the installer warns if it isn't).
 
+### Windows
+- `ani-cli`'s usual deps: **curl**, **mpv**, **fzf** (all can be installed via [Scoop](https://scoop.sh/): `scoop install curl mpv fzf git`).
+- A bash environment (like **Git Bash**, which comes with Git for Windows).
+- A free **Vercel** account + the Vercel CLI (`npm i -g vercel`, then `vercel login`).
+
+---
+
 ## Install
+
+### Linux / macOS
 
 ```sh
 git clone https://github.com/Edneam/ani-cli-relay
@@ -31,6 +41,18 @@ vercel login          # if you haven't already
 ```
 
 The installer **deploys your relay**, then installs a patched `ani-cli` into `~/.local/bin` that points at it. Re-run it any time to update.
+
+### Windows
+
+> [!IMPORTANT]
+> Because interactive terminal utilities like `fzf` require a real TTY on Windows, **`ani-cli-relay` must be run from Git Bash** (it will not render properly inside native CMD or PowerShell).
+
+```powershell
+# Open PowerShell and run:
+powershell -ExecutionPolicy Bypass .\install.ps1
+```
+
+The installer will deploy your Vercel relay, patch `ani-cli`, and set up wrapper shims. If **Scoop** is detected, the wrapper is automatically created in your Scoop shims directory so `ani-cli-relay` is available globally in Git Bash immediately. Otherwise, it will save it to a local `bin` folder and guide you on adding it to your PATH.
 
 Already deployed a relay, or want to reuse one? Skip the deploy:
 
